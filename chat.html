@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mastery Blog - Chat</title>
+        <link rel="icon" type="image/png" href="images/favicon.png">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <button id="menu-btn">☰</button>
+        <div id="menu-container" class="menu-hidden">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="whycrochet.html">Why Crochet</a></li>
+                <li><a href="progress.html">Progress</a></li>
+                <li><a href="photos.html">Work I've Done</a></li>
+                <li><a href="aboutproject.html">About My Project</a></li>
+                <li><a href="onepager.html">One Pager</a></li>
+                <li><a href="chat.html">Chat</a></li>
+            </ul>
+        </div>
+        <main class="article-container">
+            <h2>Chat</h2>
+            <p>A place for people to discuss projects and progress, or ask any questions!</p>
+
+            <div id="feed-list" class="chat-box"></div>
+
+            <div id="comment-form">
+                <input type="text" id="feed-name" placeholder="Your name" maxlength="40">
+                <textarea id="feed-text" placeholder="Type a message... (Enter to send)" rows="2" maxlength="500"></textarea>
+                <button id="feed-submit">Send</button>
+            </div>
+        </main>
+
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+        <script src="firebase-feed.js"></script>
+        <script>
+            setupFeed({
+                collection: db.collection("chat"),
+                newestFirst: false,
+                scrollToBottom: true
+            });
+        </script>
+        <script src="script.js"></script>
+    </body>
+</html>
