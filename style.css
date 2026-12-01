@@ -5,6 +5,12 @@ body {
     background-color: #b0daf7;
 }
 a {
+    color: blue; 
+}
+a:hover {
+    color: #80d0fa;
+}
+li {
     padding: 10px;
     background-color: dodgerblue;
     display: block;
@@ -18,7 +24,7 @@ a {
     border-radius: 15px;
     box-shadow: 4px 4px 6px #838383;
 }
-a:hover {
+li:hover {
     background-color: #0e60df;
     color:lavender;
 }
