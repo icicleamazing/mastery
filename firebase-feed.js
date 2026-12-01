@@ -1,8 +1,10 @@
 const firebaseConfig = {
-    apiKey: "YOUR_API_KEY",
-    authDomain: "YOUR_PROJECT.firebaseapp.com",
-    projectId: "YOUR_PROJECT",
-    appId: "YOUR_APP_ID"
+    apiKey: "AIzaSyD3ifcPK15Sc_W9okCp40_9bgP2X5UbO0c",
+    authDomain: "chatingggs.firebaseapp.com",
+    projectId: "chatingggs",
+    storageBucket: "chatingggs.firebasestorage.app",
+    messagingSenderId: "571152757062",
+    appId: "1:571152757062:web:6da0ee52f9cf0e6f54f547"
 };
 
 firebase.initializeApp(firebaseConfig);
