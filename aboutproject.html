@@ -25,6 +25,26 @@
             <br>
             <p>I'm also going to do research into the mental health effects of crochet on things like ADHD, ASD, and Aphantasia. I don't know what exactly I will do to show this, but we'll see.</p>
         </main>
+        <section id="comments-section" class="article-container">
+            <h3>Comments</h3>
+            <div id="comment-form">
+                <input type="text" id="feed-name" placeholder="Your name" maxlength="40">
+                <textarea id="feed-text" placeholder="Leave a comment..." rows="3" maxlength="500"></textarea>
+                <button id="feed-submit">Post Comment</button>
+            </div>
+            <div id="feed-list"></div>
+        </section>
+
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+        <script src="firebase-feed.js"></script>
+        <script>
+            setupFeed({
+                collection: db.collection("pages").doc("index").collection("comments"),
+                newestFirst: true,
+                scrollToBottom: false
+            });
+        </script>
         <script src="script.js"></script>
     </body>
 </html>
