@@ -73,6 +73,26 @@
                 <p>I’m currently making a cardigan so I can learn about the design of a cardigan. I realized it’s way too large, but since I’ve already made over 900 stitches, I’m just going to continue, because if I tried to make it smaller I would have to undo about 800 of them.</p>
             </div>
         </main>
+                <section id="comments-section" class="article-container">
+            <h3>Comments</h3>
+            <div id="comment-form">
+                <input type="text" id="feed-name" placeholder="Your name" maxlength="40">
+                <textarea id="feed-text" placeholder="Leave a comment..." rows="3" maxlength="500"></textarea>
+                <button id="feed-submit">Post Comment</button>
+            </div>
+            <div id="feed-list"></div>
+        </section>
+
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+        <script src="firebase-feed.js"></script>
+        <script>
+            setupFeed({
+                collection: db.collection("pages").doc("progress").collection("comments"),
+                newestFirst: true,
+                scrollToBottom: false
+            });
+        </script>
         <script src="script.js"></script>
     </body>
 </html>
